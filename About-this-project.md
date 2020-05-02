@@ -4,7 +4,7 @@ Topic of the mini project
 ====
 Fleamarket managing program using CRUD
 
-mini project 가 가지고 있는 대략적인 기능 설명
+Functions that this mini project has
 ====
 - Sign up
 회원가입
